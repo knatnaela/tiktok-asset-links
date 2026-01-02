@@ -1,0 +1,17 @@
+{
+  "name": "tiktok-assetlinks",
+  "version": "1.0.0",
+  "description": "Digital Asset Links for TikTok OAuth Android App Links",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build needed'",
+    "start": "vercel dev"
+  },
+  "keywords": ["assetlinks", "android", "tiktok"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vercel": "^34.0.0"
+  }
+}
+

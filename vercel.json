@@ -1,0 +1,24 @@
+{
+    "public": true,
+    "rewrites": [
+        {
+            "source": "/api/v1/influencers/tiktok/callback",
+            "destination": "/api/tiktok/callback"
+        }
+    ],
+    "headers": [
+        {
+            "source": "/.well-known/assetlinks.json",
+            "headers": [
+                {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        }
+    ]
+}

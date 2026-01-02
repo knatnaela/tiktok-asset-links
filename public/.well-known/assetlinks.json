@@ -1,0 +1,25 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.laki_remit_app.laki_remit_app.staging",
+      "sha256_cert_fingerprints": [
+        "AC6D7B0B70F8DB81BA3250638A0DFF3275050E24A6BF236F3443E1D280C9E829",
+        "EF9F2E8F35DA742E244046EC8EC976067A93F1561567D101F6564A94F44CBE14"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.laki_remit_app.laki_remit_app",
+      "sha256_cert_fingerprints": [
+        "AC6D7B0B70F8DB81BA3250638A0DFF3275050E24A6BF236F3443E1D280C9E829",
+        "EF9F2E8F35DA742E244046EC8EC976067A93F1561567D101F6564A94F44CBE14"
+      ]
+    }
+  }
+]
+
